@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Canilens</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        overflow-x: hidden;
+    }
+
+    /* ===== HEADER ===== */
+    header {
+        position: absolute;
+        top: 20px;
+        width: 100%;
+        z-index: 10;
+    }
+
+    nav {
+        display: flex;
+        justify-content: space-around;
+        color: white;
+        font-size: 14px;
+        letter-spacing: 1px;
+    }
+
+    nav a {
+        text-decoration: none;
+        color: white;
+        font-weight: bold;
+    }
+
+    /* ===== HERO ===== */
+    main {
+        height: 100vh;
+        background: url('New folder/bernadya1.JPG') no-repeat center/cover;
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    main::after {
+        content: "";
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        z-index: 1;
+        background: rgba(0, 0, 0, 0.2);
+    }
+
+    .hero-content {
+        height: 120vh; 
+        position: relative;  
+        z-index: 2;           /* biar setinggi layar */
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;  /* ⬅️ ini yang bikin turun ke bawah */
+        align-items: center;
+        padding-bottom: 80px;       /* jarak dari bawah */
+        color: white;
+    }
+
+    .hero-content h1 {
+        font-size: 25px;
+        margin-bottom: 0px;
+    }
+
+    .curved-text {
+        width: 950px;
+        margin-top: -100px;
+        display: block;
+    }
+
+    .curved-text text {
+        letter-spacing: 3px;
+    }
+
+    .bottom-shape {
+        position: absolute;
+        bottom: 0;
+        width: 100%;
+        height: 300px;
+        background: linear-gradient(to right, #2c5aa0, #174a8b);
+        border-radius: 50% 50% 0 0;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        z-index: 2;
+        padding-top: 60px;
+    }
+
+    .logo {
+        width: 200px;
+        height: 200px;
+        background: #174a8b;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        color: white;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        position: absolute;
+        z-index: 2;
+        top: -40px;
+    }
+
+    .logo img {
+        width: 200px;
+        margin-bottom: 10px;
+
+    }
+
+    .logo span {
+        letter-spacing: 3px;
+        font-size: 14px;
+    }
+
+    /* ===== EVENT SECTION ===== */
+    .event {
+        background: linear-gradient(#2c5aa0, #0f3f85);
+        color: white;
+        text-align: center;
+        padding: 80px 20px;
+    }
+
+    .event h1 {
+        font-size: 48px;
+        margin-bottom: 10px;
+    }
+
+    .event h2 {
+        font-size: 20px;
+        margin-bottom: 60px;
+    }
+
+    .event-gallery {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        flex-wrap: wrap;
+        margin-bottom: 60px;
+    }
+
+    .event-gallery img {
+        width: 250px;
+        height: 250px;
+        object-fit: cover;
+        border-radius: 30px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    .quote {
+        font-size: 18px;
+        margin-bottom: 40px;
+        opacity: 0.9;
+    }
+
+    .contact {
+        font-size: 18px;
+        font-weight: bold;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <a href="canilens.html">WHAT IS CANILENS?</a>
+        <a href="canilens2.html">EVENT PHOTOS</a>
+        <a href="canilens3.html">REGISTER NOW</a>
+    </nav>
+</header>
+
+<main>
+    <section class="hero-content">
+        <h1>Welcome to The</h1>
+        <svg viewBox="0 0 500 300" class="curved-text">
+            <path id="curve" d="M50,200 C150,50 350,50 450,200" fill="transparent"/>
+            <text fill="white" font-size="28" font-weight="bold">
+            <textPath href="#curve" startOffset="50%" text-anchor="middle">PHOTOGRAPHY COMMUNITY</textPath>
+            </text>
+        </svg>
+    </section>
+
+    <section class="bottom-shape">
+        <div class="logo">
+            <img src="New folder/logocanilens.png">
+        </div>
+    </section>
+</main>
+
+<!-- ===== TAMBAHAN SECTION EVENT ===== -->
+<section class="event">
+    <h1>Latest Event</h1>
+    <h2>ASH WEDNESDAY MASS</h2>
+
+    <div class="event-gallery">
+        <img src="New folder/photo1.jpg" alt="Komuni">
+        <img src="New folder/photo2.jpg" alt="Misa">
+        <img src="New folder/photo3.jpg" alt="Misdinar">
+    </div>
+
+    <div class="quote">
+        "Great photography is about depth of feeling, not depth of field."<br>
+        Peter Adams
+    </div>
+
+    <div class="contact">
+        CONTACT PERSON <br>
+        +62 812-XXXX-XXXX
+    </div>
+</section>
+
+</body>
+</html>
